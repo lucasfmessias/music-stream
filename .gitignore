@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Node
+node_modules/
+npm-debug.log
+
+# Database
+*.mdf
+*.ldf
+MusicStreamDB.mdf
+
+# Visual Studio
+.vscode/
+*.sln.iml

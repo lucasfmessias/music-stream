@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MusicStream.Application/MusicStream.Application.csproj" />
+  <Project Path="MusicStream.Domain/MusicStream.Domain.csproj" />
+  <Project Path="MusicStream.Infrastructure/MusicStream.Infrastructure.csproj" />
+  <Project Path="MusicStreamAPI/MusicStreamAPI.csproj" />
+</Solution>
